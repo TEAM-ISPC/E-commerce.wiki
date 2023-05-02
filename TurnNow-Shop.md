@@ -7,5 +7,6 @@
 • **21 de abril 2023 →** Se realiza la entrega del Sprint 0. Se efectuó una reunión mediante Meet _(retrospective)_ con todos los miembros del equipo para llevar a cabo una retrospectiva del sprint, en la que se discutió la participación en grupo y su impacto en los resultados obtenidos durante este periodo.  
 • **23 de abril 2023 →** Hoy se llevó a cabo la reunión introductoria _(planning)_ del Sprint 1 en la que se presentaron las actividades y se explicó cómo será la interacción de los miembros del equipo con GitHub.  
 • **25 de abril 2023 →** Hoy se llevó a cabo la reunión de grupo _(daily)_ encargado del SPA definiendo las páginas HTML a migrar. Se define login, home de tienda, detalle de producto y carrito de compra como páginas para migrar a SPA. Posteriormente, se llevó a cabo una reunión vía Meet _(daily)_ con los miembros encargados de elaborar el script de la base de datos en MySQL, para establecer las metas a seguir y así completar la actividad.  
+• **27 de abril 2023 →** Luego de que algunos integrantes del equipo decidieran abandonar, nos reunimos vía Meet _(daily)_ para planear una estrategia que nos permitiera completar el sprint con éxito.  
 
  
