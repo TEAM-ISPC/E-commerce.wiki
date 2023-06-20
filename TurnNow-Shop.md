@@ -12,8 +12,19 @@
 • **03 de mayo 2023 →** Se llevó a cabo una reunión a través de Whatsapp _(daily)_ para finalizar la actividad de MySQL por parte de los miembros responsables.  
 • **04 de mayo 2023 →** Los miembros responsables de la actividad de Python sostuvieron una reunión a través de Discord _(daily)_ para aclarar algunos puntos.  
 • **07 de mayo 2023 →** Se realizó la entrega del sprint. Al finalizar el día, se llevó a cabo una reunión a través de Meet que constó de dos partes: en la primera parte _(planning)_ se presentó una parte del Sprint 2, ya que aún no se habían establecido completamente las actividades. Durante la segunda parte de la reunión _(retrospective)_, se evaluó el rendimiento del equipo en el Sprint 1, y se discutió la situación de un miembro que había sido previamente identificado como necesitado de mejora en su rendimiento. A pesar de haber sido ofrecida varias oportunidades para mejorar, no se observaron cambios significativos en su participación en el proyecto durante el Sprint 1.  
-• **11 de mayo 2023 →** Se llevó a cabo una reunión con una posible nueva integrante. Durante la reunión, se presentó el proyecto y se explicó la estructura organizativa del equipo. Además, se le brindó la oportunidad de presentarse y exponer sus objetivos para trabajar en conjunto.  
-• **14 de mayo 2023 →** La nueva integrante se unió oficialmente al equipo.  
-• **15 de mayo 2023 →** Se realizó una reunión a través de Whatsapp _(daily)_ entre los integrantes responsables de las actividades de back-end para determinar cuál será la primera actividad a completar.    
-• **17 de mayo 2023 →** Hubo una reunión vía Whatsapp _(daily)_ entre los integrantes del back-end para aclarar los últimos detalles relacionados con la actividad en curso.  
+• **11 de mayo 2023 →** Se llevó a cabo una reunión con una posible nueva integrante. Durante la reunión, se presentó el proyecto y se explicó la estructura organizativa del equipo. Además, se le brindó la oportunidad de presentarse y exponer sus objetivos para trabajar en conjunto.    
+• **14 de mayo 2023 →** La nueva integrante se unió oficialmente al equipo.    
+• **15 de mayo 2023 →** Se realizó una reunión a través de Whatsapp _(daily)_ entre los integrantes responsables de las actividades de back-end para determinar cuál será la primera actividad a completar.      
+• **17 de mayo 2023 →** Hubo una reunión vía Whatsapp _(daily)_ entre los integrantes del back-end para aclarar los últimos detalles relacionados con la actividad en curso.    
 • **18 de mayo 2023 →** Se llevó a cabo una reunión _(daily)_ entre los integrantes del back-end donde se tomaron decisiones para completar las demás actividades de alta prioridad.  
+• **22 de mayo 2023 →** Realizamos una reunión de evaluación para analizar nuestro rendimiento durante el sprint _(retrospective)_ y se presentaron las condiciones para el próximo sprint _(planning)_.   
+• **23 de mayo 2023 →** Se llevó a cabo una reunión a través de Whatsapp _(daily)_ con el fin de aclarar algunos malentendidos relacionados con las actividades.     
+• **29 de mayo 2023 →**  Los miembros del equipo se reunieron a través de Meet _(daily)_ para analizar y aclarar las actividades pendientes.  
+• **04 de junio 2023 →** Se realizó la entrega final del sprint.  
+• **05 de junio 2023 →** Los miembros activos del equipo se reunieron para evaluar los resultados del sprint 3 _(retrospective)_ y discutir las actividades del próximo sprint _(planning)_.    
+• **06 de junio 2023 →** Se llevó a cabo una reunión a través de Meet _(daily)_ para establecer una estrategia y planificar la ejecución del sprint.    
+• **10 de junio 2023 →** Se realizó una reunión vía Whatsapp _(daily)_ para colaborar en la realización de algunas actividades de manera conjunta.  
+• **14 de junio 2023 →** Se llevó a cabo una reunión a través de Meet _(daily)_ para aclarar dudas y detalles relacionados con las actividades.  
+• **17 de junio 2023 →** Se realizó una reunión vía Meet _(daily)_ para trabajar en la creación del video promocional de la página.  
+• **18 de junio 2023 →** Se realizó la entrega final del sprint.  
+• **20 de junio 2023 →** El video promocional se publica en el drive para su acceso y visualización.  
